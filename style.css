@@ -1,0 +1,84 @@
+/* -------------------------------------- */
+/* sglya page ani body sathi fix ani vrun normal down kel */
+body 
+{
+    font-family: Arial;
+    background: #e5ddd5;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    border-radius: 10px;
+    /* //background-image: -moz-linear-gradient(""); */
+}
+/* -------------------------------------- */
+/* he main mobile chat box sathi ani fixed krun takal tyamule fatun yenar nhi */
+.app
+{
+    width: 350px;
+    height: 600px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 0px 10px gray;
+    display: flex;    
+    flex-direction: column;
+}
+/* -------------------------------------- */
+.header 
+{
+    background: #075e54;
+    color: white;
+    padding: 15px;
+    font-weight: bold;
+}
+/* ------------- msg area & scroll & space ------------------------- */
+
+.chatBox
+{
+    flex: 1;
+    padding: 10px;
+    overflow-y: auto;  
+    background: #ece5dd;
+}
+/* ------------padding(space) & margin(gap) & rounded corners-------------------------- */
+/* paddig = rouded + space */
+.msg 
+{
+    padding: 8px 10px;
+    margin: 5px;
+    border-radius: 8px;
+    max-width: 70%;
+}
+/* ----------- user msg right kde yeyasathi use kel--------------------------- */
+/* .user 
+{
+    background: #dcf8c6;
+    align-self: flex-end;
+} */
+/* --------------- bot cha msg left side la yenyasathi ----------------------- */
+/* .bot 
+{
+    background: white;
+    align-self: flex-start;
+} */
+/* ------------- button side by side ------------------------- */
+.inputBox
+{
+    display: flex;
+    padding: 10px;
+}
+/* -------------------------------------- */
+.inputBox input 
+{
+    flex: 1;
+    padding: 8px;
+    column-gap: 1cm;
+}
+/* -------------------------------------- */
+.inputBox button:hover
+ {
+    background: #075e54;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+}
